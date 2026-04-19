@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+python-jose
+cryptography
+python-dotenv
+httpx
+certifi
+slowapi
